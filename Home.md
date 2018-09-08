@@ -23,4 +23,4 @@ Dynamic skin change library based on [AndroidChangeSkin](https://github.com/hong
 
 ## Recent changes
 
-* [changelist-2.1.2-beta](changes/changelist-2.1.2-beta)
+* [changelist-2.1.2-beta](changelist-2.1.2-beta)
