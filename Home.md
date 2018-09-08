@@ -1,6 +1,6 @@
 Dynamic skin change library based on [AndroidChangeSkin](https://github.com/hongyangAndroid/AndroidChangeSkin).
 
-# Support attributes
+## Support attributes
 
 * background
 * text
@@ -21,6 +21,6 @@ Dynamic skin change library based on [AndroidChangeSkin](https://github.com/hong
 * thumb
 * popupBackground
 
-# Recent changes
+## Recent changes
 
-* [changelist-2.1.2-beta](changelist-2.1.2-beta)
+* [changelist-2.1.2-beta](changes/changelist-2.1.2-beta)
