@@ -1,4 +1,4 @@
 
-# 2018-09-08
+## 2018-09-08
 
 * Change `carbon` library dependency to `provided`.
